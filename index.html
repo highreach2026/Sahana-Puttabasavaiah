@@ -1850,27 +1850,25 @@ var jkit_element_pagination_option = {"element_prefix":"jkit_element_ajax_"};
 	const GROUNDED_CRAFT_COLLECTIONS = {
 		theatre: {
 			selector: '#disciplines [data-id="40a86a62"]',
-			kicker: "Grounded Craft Collection • 5 Photos",
+			kicker: "Grounded Craft Collection • 4 Photos",
 			title: "THEATRE & DIRECTION",
 			subtitle: "7+ years with govt-affiliated repertory Rangakirana and director of Tukrana Kanasu at Yuva Rangotsava 2026.",
 			items: [
 				{ src: "./Tukrana%20kanasu/8946e306-ad39-4082-bd38-cb0ce1247f0f.jpg", caption: "Tukrana Kanasu — Ensemble Cast on Stage" },
 				{ src: "./Tukrana%20kanasu/5c3ab20b-f2a6-4a8a-a2f4-394d7ce4cfa2.jpg", caption: "With Playwright & Mentor Dr. Chandrashekhara Kambara" },
-				{ src: "./Tukrana%20kanasu/9a3bd120-1117-4b1d-b0e8-ae779257618c.jpg", caption: "Tukrana Kanasu — Stage Repertory Group" },
 				{ src: "./Images%20for%20Web/magnific_recreate-the-uploaded-reference-image_3zrtkeHREY.png", caption: "Stage Drape & Dramatic Character Study" },
 				{ src: "./Images%20for%20Web/magnific_a-young-woman-with-delicate-natural-facial-features_3zrm3m8REY.png", caption: "Movement & Physicality Portrait" }
 			]
 		},
 		dance: {
 			selector: '#disciplines [data-id="2124c6b9"]',
-			kicker: "Grounded Craft Collection • 5 Photos",
+			kicker: "Grounded Craft Collection • 4 Photos",
 			title: "DANCE & FOLKLORE",
 			subtitle: "Junior & Senior Certified Bharatanatyam exponent trained in Kalari, Kamsale, Kolata, Dollu Kunita & Patta Kunita.",
 			items: [
 				{ src: "./Images%20for%20Web/magnific_recreate-the-uploaded-reference-image_fHWJBwnCDY.png", caption: "Bharatanatyam Classical Stage Pose" },
 				{ src: "./Images%20for%20Web/magnific_an-ultra-photorealistic-fine-art-portrait-of-a-young_w4ETLFp7EI.png", caption: "Classical Mudra & Silk Costume Study" },
 				{ src: "./Images%20for%20Web/magnific_an-ultra-photorealistic-fine-art-studio-portrait_KLX3v3Okqp.png", caption: "Seated Bharatanatyam Studio Portrait" },
-				{ src: "./Images%20for%20Web/magnific_a-photorealistic-black-and-white-fine-art-studio_ksBRBc416B.jpg", caption: "Monochrome Classical Dance Mudra" },
 				{ src: "./Images%20for%20Web/magnific_recreate-the-uploaded-reference-photograph_Eb0yXWmuuO.png", caption: "Fine-Art Classical Expression Study" }
 			]
 		},
@@ -1915,12 +1913,11 @@ var jkit_element_pagination_option = {"element_prefix":"jkit_element_ajax_"};
 		},
 		tukrana: {
 			selector: '#works [data-id="14daec50"]',
-			kicker: "The Art of Becoming • 5 Photos",
+			kicker: "The Art of Becoming • 4 Photos",
 			title: "Tukrana Kanasu.",
 			subtitle: "Play Direction (Yuva Rangotsava)",
 			items: [
 				{ src: "./Tukrana%20kanasu/8946e306-ad39-4082-bd38-cb0ce1247f0f.jpg", caption: "Tukrana Kanasu — Full Cast & Crew on Stage" },
-				{ src: "./Tukrana%20kanasu/9a3bd120-1117-4b1d-b0e8-ae779257618c.jpg", caption: "Tukrana Kanasu — Stage Ensemble Grouping" },
 				{ src: "./Tukrana%20kanasu/5c3ab20b-f2a6-4a8a-a2f4-394d7ce4cfa2.jpg", caption: "With Playwright Dr. Chandrashekhara Kambara" },
 				{ src: "./Tukrana%20kanasu/WhatsApp%20Image%202026-11-28%20at%2010.35.06%20PM.jpeg", caption: "Nirdigantha Theatre & Lighting Workshop Ensemble" },
 				{ src: "./Tukrana%20kanasu/WhatsApp%20Image%202026-11-28%20at%2010.35.05%20PM%20(2).jpeg", caption: "Nirdigantha Lighting Design Workshop Certification" }
@@ -2110,7 +2107,7 @@ var jkit_element_pagination_option = {"element_prefix":"jkit_element_ajax_"};
 		widget.classList.add("gc-gallery-trigger");
 		widget.setAttribute("role", "button");
 		widget.setAttribute("tabindex", "0");
-		widget.setAttribute("aria-label", "Open " + col.title + " 5-photo gallery");
+		widget.setAttribute("aria-label", "Open " + col.title + " " + col.items.length + "-photo gallery");
 
 		if (col.badge !== false) {
 			const badge = document.createElement("span");

@@ -144,9 +144,31 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 				}
 				.elementor-1925 [data-id="ytvideos"]:not(.elementor-motion-effects-element-type-background),
 				.elementor-1925 [data-id="ytvideos"] > .elementor-motion-effects-container > .elementor-motion-effects-layer {
-					background-image: url("https://i.ytimg.com/vi/l6I65-UCUZE/hqdefault.jpg") !important;
-					background-position: center center !important;
-					background-size: cover !important;
+					background-color: #0B0B0B !important;
+					background-image: linear-gradient(145deg, #161616 0%, #0B0B0B 60%, #1F120C 100%) !important;
+					position: relative;
+				}
+				.yt-front-icon {
+					position: absolute;
+					top: 56%;
+					left: 50%;
+					transform: translate(-50%, -50%);
+					width: 88px;
+					height: 88px;
+					border-radius: 999px;
+					border: 2px solid rgba(255, 255, 255, 0.32);
+					background: rgba(255, 255, 255, 0.06);
+					color: #FFFFFF;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					pointer-events: none;
+					transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+				}
+				.elementor-1925 [data-id="ytvideos"]:hover .yt-front-icon {
+					border-color: #FF4D00;
+					background: #FF4D00;
+					transform: translate(-50%, -50%) scale(1.06);
 				}
 				.elementor-1925 .elementor-element.elementor-element-4fc18746,
 				.elementor-1925 .elementor-element.elementor-element-54f5d7c1 {
@@ -1426,6 +1448,11 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 				</div>
 		<div class="elementor-element elementor-element-4244c8f7 e-con-full e-flex e-con e-child" data-id="ytvideos-spacer" data-element_type="container" data-e-type="container"></div>
 				</div>
+				</div>
+				<div class="yt-front-icon" aria-hidden="true">
+					<svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+						<polygon points="7,5 20,12 7,19"></polygon>
+					</svg>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-54f5d7c1 e-con-full jkit-sticky-element--enabled e-flex jkit-sticky-element-on--down jkit-sticky-position--sticky e-con e-child" data-id="54f5d7c1" data-element_type="container" data-e-type="container" data-settings="{&quot;jkit_sticky_device&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;jkit_sticky_top_position&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:20,&quot;sizes&quot;:[]},&quot;animation&quot;:&quot;none&quot;}">

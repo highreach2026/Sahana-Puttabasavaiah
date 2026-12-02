@@ -142,6 +142,12 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 					background-image: url("./Gokula%20nirgamana/51745ba2-ff73-4076-b738-9384081e7e14.jpg") !important;
 					background-position: center 18% !important;
 				}
+				.elementor-1925 [data-id="ytvideos"]:not(.elementor-motion-effects-element-type-background),
+				.elementor-1925 [data-id="ytvideos"] > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+					background-image: url("https://i.ytimg.com/vi/l6I65-UCUZE/hqdefault.jpg") !important;
+					background-position: center center !important;
+					background-size: cover !important;
+				}
 				.elementor-1925 .elementor-element.elementor-element-4fc18746,
 				.elementor-1925 .elementor-element.elementor-element-54f5d7c1 {
 					display: none !important;
@@ -824,6 +830,28 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 				.gc-gallery-card:hover img {
 					transform: scale(1.04);
 				}
+				.gc-video-play {
+					position: absolute;
+					top: 46%;
+					left: 50%;
+					transform: translate(-50%, -50%);
+					width: 54px;
+					height: 54px;
+					border-radius: 999px;
+					background: rgba(11, 11, 11, 0.78);
+					border: 2px solid #FFFFFF;
+					color: #FFFFFF;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					pointer-events: none;
+					transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+				}
+				.gc-gallery-card:hover .gc-video-play {
+					background: #FF4D00;
+					border-color: #FF4D00;
+					transform: translate(-50%, -50%) scale(1.08);
+				}
 				.gc-gallery-card-caption {
 					position: absolute;
 					left: 0;
@@ -1380,6 +1408,23 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-4244c8f7 e-con-full e-flex e-con e-child" data-id="4244c8f7" data-element_type="container" data-e-type="container"></div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2a4da644 e-con-full jkit-sticky-element--enabled e-flex jkit-sticky-element-on--down jkit-sticky-position--sticky e-con e-child" data-id="ytvideos-wrap" data-element_type="container" data-e-type="container" data-settings="{&quot;jkit_sticky_device&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;jkit_sticky_top_position&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:20,&quot;sizes&quot;:[]},&quot;animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-484213ed e-con-full e-flex e-con e-child" data-id="ytvideos" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-3f9d3bd8 e-con-full e-flex e-con e-child" data-id="ytvideos-inner" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-5b5a77d1 e-con-full e-flex e-con e-child" data-id="ytvideos-head" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-704f58f3 e-con-full e-flex e-con e-child" data-id="ytvideos-title-wrap" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-24242950 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="ytvideos-title" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;none&quot;}" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Stage &amp; Screen Reels.</h3>				</div>
+				</div>
+		<div class="elementor-element elementor-element-5ef628c2 e-con-full e-flex e-con e-child" data-id="ytvideos-sub-wrap" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-29abcbc8 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="ytvideos-sub" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;none&quot;}" data-widget_type="heading.default">
+					<h6 class="elementor-heading-title elementor-size-default">YouTube Video Gallery — Watch Full Performances</h6>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-4244c8f7 e-con-full e-flex e-con e-child" data-id="ytvideos-spacer" data-element_type="container" data-e-type="container"></div>
 				</div>
 				</div>
 				</div>
@@ -1965,6 +2010,18 @@ var jkit_element_pagination_option = {"element_prefix":"jkit_element_ajax_"};
 				{ src: "./Gokula%20nirgamana/e69e003a-ac6e-4431-b744-9a4a6b3bb90f.jpg", caption: "Gokula Nirgamana — Ensemble Mudra Scene" }
 			]
 		},
+		youtubeVideos: {
+			selector: '#works [data-id="ytvideos"]',
+			badgeText: "3 Videos ↗",
+			kicker: "The Art of Becoming • 3 YouTube Videos",
+			title: "Stage & Screen Reels.",
+			subtitle: "Click any performance video below to watch directly on Sahana Puttabasavaiah's YouTube channel.",
+			items: [
+				{ src: "https://i.ytimg.com/vi/l6I65-UCUZE/hqdefault.jpg", caption: "Maya — Kannada Short Movie (Watch on YouTube)", youtubeUrl: "https://www.youtube.com/watch?v=l6I65-UCUZE" },
+				{ src: "https://i.ytimg.com/vi/G-ZSBzMPL4Q/hqdefault.jpg", caption: "Darashiko Drama (Watch on YouTube)", youtubeUrl: "https://www.youtube.com/watch?v=G-ZSBzMPL4Q" },
+				{ src: "https://i.ytimg.com/vi/4qFtv21t6PA/hqdefault.jpg", caption: "ಸೋರುತ್ತಿಹುದು ಸಂಬಂಧ ನಾಟಕ (Watch on YouTube)", youtubeUrl: "https://www.youtube.com/watch?v=4qFtv21t6PA" }
+			]
+		},
 		certNational: {
 			selector: '#certificates [data-cert-gallery="certNational"]',
 			badge: false,
@@ -2099,17 +2156,28 @@ var jkit_element_pagination_option = {"element_prefix":"jkit_element_ajax_"};
 				img.loading = "lazy";
 				card.appendChild(img);
 
+				if (item.youtubeUrl) {
+					const play = document.createElement("span");
+					play.className = "gc-video-play";
+					play.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"></polygon></svg>';
+					card.appendChild(play);
+				}
+
 				const cap = document.createElement("div");
 				cap.className = "gc-gallery-card-caption";
 				cap.innerHTML =
 					'<span>' + item.caption + '</span>' +
-					'<span class="gc-gallery-card-index">0' + (idx + 1) + '/0' + col.items.length + '</span>';
+					'<span class="gc-gallery-card-index">' + (item.youtubeUrl ? 'YouTube ↗' : ('0' + (idx + 1) + '/0' + col.items.length)) + '</span>';
 				card.appendChild(cap);
 			} else {
 				card.appendChild(buildPlaceholder(item, idx));
 			}
 
 			card.addEventListener("click", function () {
+				if (item.youtubeUrl) {
+					window.open(item.youtubeUrl, "_blank", "noopener,noreferrer");
+					return;
+				}
 				openLightbox(idx);
 			});
 			gridEl.appendChild(card);
@@ -2141,7 +2209,7 @@ var jkit_element_pagination_option = {"element_prefix":"jkit_element_ajax_"};
 		if (col.badge !== false) {
 			const badge = document.createElement("span");
 			badge.className = "gc-gallery-badge";
-			badge.textContent = col.items.length + " Photos ↗";
+			badge.textContent = col.badgeText || (col.items.length + " Photos ↗");
 			widget.appendChild(badge);
 		}
 
